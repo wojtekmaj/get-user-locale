@@ -58,5 +58,5 @@
     "url": "git+https://github.com/wojtekmaj/get-user-locale.git"
   },
   "funding": "https://github.com/wojtekmaj/get-user-locale?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
